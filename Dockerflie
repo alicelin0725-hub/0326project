@@ -16,7 +16,7 @@ RUN pip3 install -r requirements.txt
 RUN mkdir -p ¡§${ROOT_DIR}/src/static/config¡¨ && \
     mkdir -p ¡§${ROOT_DIR}/src/static/data¡¨
     
-COPY src/*.py ${ROOT_DIR}/src/ \
+COPY src/*.py ${ROOT_DIR}/src/ \  
 
 WORKDIR /app
 
